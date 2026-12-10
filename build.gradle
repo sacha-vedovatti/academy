@@ -17,8 +17,6 @@ repositories {
 }
 
 loom {
-	// Client-only code lives in src/client and cannot be referenced from src/main.
-	// This guarantees the server never loads a client class.
 	splitEnvironmentSourceSets()
 
 	mods {
@@ -43,8 +41,6 @@ dependencies {
 	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-
-	// Cobblemon is written in Kotlin: its runtime is required to launch it in dev.
 	modImplementation "com.cobblemon:fabric:${project.cobblemon_version}"
 	modRuntimeOnly "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
 }
