@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+*.launch
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric dev environment
+run/
+
+# Java
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr

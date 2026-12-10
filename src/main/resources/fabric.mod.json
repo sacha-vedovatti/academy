@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "ktsacademy",
+  "version": "${version}",
+  "name": "KTS Academy",
+  "description": "Server features for Cobblemon Academy. Optional on the client for extra visuals.",
+  "authors": [
+    "siickzz"
+  ],
+  "contact": {
+    "sources": "https://github.com/sacha-vedovatti/academy"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/ktsacademy/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.siickzz.ktsacademy.KTSAcademy"
+    ],
+    "client": [
+      "com.siickzz.ktsacademy.client.KTSAcademyClient"
+    ]
+  },
+  "mixins": [
+    "ktsacademy.mixins.json",
+    {
+      "config": "ktsacademy.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.0"
+  }
+}
